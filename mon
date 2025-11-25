@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Mohamed Camara</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+    header { background:#0c2b4a; color:white; padding:2rem; text-align:center; }
+    nav { background:#f0f0f0; padding:1rem; text-align:center; }
+    nav a { margin:0 1rem; text-decoration:none; color:#0c2b4a; font-weight:bold; }
+    section { padding:2rem 10%; }
+    h2 { color:#0c2b4a; }
+    .project { border:1px solid #ddd; padding:1rem; margin-bottom:1.5rem; }
+    footer { text-align:center; padding:1.5rem; background:#eee; margin-top:2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mohamed Camara</h1>
+    <p>Économiste des ressources naturelles — Rente minière, soutenabilité, institutions</p>
+  </header>
+
+  <nav>
+    <a href="#projets">Projets</a>
+    <a href="#cv">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="cv">
+    <h2>À propos</h2>
+    <p>Je suis chercheur et analyste économique spécialisé dans l'étude de la rente minière et de ses impacts économiques et institutionnels, notamment en Afrique subsaharienne.</p>
+
+    <h3>Compétences</h3>
+    <ul>
+      <li>Économétrie (panel, GMM, VAR)</li>
+      <li>Analyse de politiques publiques</li>
+      <li>Power BI (tableaux de bord interactifs)</li>
+      <li>Python / R pour analyses empiriques</li>
+    </ul>
+
+    <h3>Exemples de rapports Power BI</h3>
+    <ul>
+      <li>Formation Power BI 1 — Disponible localement</li>
+      <li>Formation Power BI 2 — Disponible localement</li>
+      <li>Dashboard Liaison — Disponible localement</li>
+    </ul>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+
+    <div class="project">
+      <h3>Effets de la rente minière sur la croissance économique</h3>
+      <p>Analyse panel sur plusieurs pays d'Afrique subsaharienne utilisant effets fixes et méthodologie MMG pour corriger les biais d'endogénéité.</p>
+    </div>
+
+    <div class="project">
+      <h3>Rente minière & qualité des institutions</h3>
+      <p>Étude bidirectionnelle utilisant panel‑VAR pour identifier les relations causales et les impulsions‑réponse.</p>
+    </div>
+
+    <div class="project">
+      <h3>Soutenabilité économique & stabilité des revenus miniers</h3>
+      <p>Étude de cas comparée combinant données quantitatives et qualitatives.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email : à renseigner</p>
+    <p>LinkedIn : à renseigner</p>
+    <p>GitHub : à renseigner</p>
+  </section>
+
+  <footer>
+    © Mohamed Camara — Portfolio professionnel
+  </footer>
+</body>
+</html>
